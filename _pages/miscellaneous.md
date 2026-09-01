@@ -9,6 +9,10 @@ author_profile: true
 
 ## Conferences & Seminars co-organized
 
+- **Workshop on Derived Categories and Moduli Spaces**  
+  ShanghaiTech University, August 30-31, 2026  
+  [Program](../files/derived_categories_moduli_spaces_workshop_brochure.pdf){: .btn--research}
+
 - Thematic session **Moduli Spaces of Sheaves and Related Topics** at Brazil-China Joint Mathematical Meeting  
   Luís Correia, Brazil, August 2026
 
