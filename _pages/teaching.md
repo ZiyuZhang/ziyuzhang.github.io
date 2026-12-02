@@ -9,6 +9,7 @@ author_profile: true
 
 ## ShanghaiTech University
 
+- MATH1317: Linear Programming. (Autumn 2026/27)
 - MATH1322: Convex Optimization. (Spring 2025/26)
 - Recitations: Mathematical Analysis I. (Autumn 2025/26)
 - MATH1122: Linear Algebra II. (Spring 2024/25)

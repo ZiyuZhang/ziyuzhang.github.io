@@ -12,20 +12,25 @@ author_profile: true
 
 {% include base_path %}
 
+- Yeqin Liu, Yu Shen, Ziyu Zhang  
+  **Cartan Determinants in algebraic geometry**  
+  arXiv:2609.29598 [math.AG]  
+  [arXiv](https://doi.org/10.48550/arXiv.2609.29598){: .btn--research} [PDF](../files/Cartan-determinant.pdf){: .btn--research}
+
 - Lars H. Halle, Klaus Hulek, Ziyu Zhang  
   **Degenerations of generalized Kummer varieties**  
   arXiv:2604.14890 [math.AG], 93 pp.  
-  [arXiv](https://doi.org/10.48550/arXiv.2604.14890){: .btn--research}
+  [arXiv](https://doi.org/10.48550/arXiv.2604.14890){: .btn--research} [PDF](../files/Kummer-degeneration.pdf){: .btn--research}
 
 - Andreas Krug, Fabian Reede, Ziyu Zhang  
   **Moduli spaces of generalised tautological bundles on Hilbert schemes**  
   arXiv:2510.11298 [math.AG], 22 pp.  
-  [arXiv](https://doi.org/10.48550/arXiv.2510.11298){: .btn--research}
+  [arXiv](https://doi.org/10.48550/arXiv.2510.11298){: .btn--research} [PDF](../files/generalized-tautological-bundles.pdf){: .btn--research}
 
 - Andreas Krug, Fabian Reede, Ziyu Zhang  
   **A smooth but non-symplectic moduli of sheaves on a hyperkähler variety**  
   arXiv:2409.08991 [math.AG], 28 pp.  
-  [arXiv](https://doi.org/10.48550/arXiv.2409.08991){: .btn--research}
+  [arXiv](https://doi.org/10.48550/arXiv.2409.08991){: .btn--research} [PDF](../files/smooth-non-symplectic.pdf){: .btn--research}
 
 - Haoning Chen, Minquan Cheng, Ziyu Zhang, Kai Liang, Zhenhao Huang, Youlong Wu  
   **On Decentralized Linearly Separable Computation With the Minimum Computation Cost**  
@@ -55,7 +60,7 @@ author_profile: true
 - Salvatore Floccari, Lie Fu, Ziyu Zhang  
   **On the motive of O'Grady's ten-dimensional hyper-Kähler varieties**  
   _Commun. Contemp. Math._ 23 (2021), no. 4, Paper No. 2050034, 50 pp.  
-  [DOI](https://doi.org/10.1142/S0219199720500340){: .btn--research} [PDF](files/motive-OG10.pdf){: .btn--research} [MathSciNet](https://mathscinet.ams.org/mathscinet-getitem?mr=4237568){: .btn--research} [zbMATH](https://zbmath.org/?q=an%3A1458.14016){: .btn--research}
+  [DOI](https://doi.org/10.1142/S0219199720500340){: .btn--research} [PDF](../files/motive-OG10.pdf){: .btn--research} [MathSciNet](https://mathscinet.ams.org/mathscinet-getitem?mr=4237568){: .btn--research} [zbMATH](https://zbmath.org/?q=an%3A1458.14016){: .btn--research}
 
 - Martin G. Gulbrandsen, Lars H. Halle, Klaus Hulek, Ziyu Zhang  
   **The geometry of degenerations of Hilbert schemes of points**  

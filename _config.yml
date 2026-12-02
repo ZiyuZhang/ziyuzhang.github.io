@@ -12,7 +12,7 @@ site_theme: "default" # The available themes options are "default", "air", "sunr
 title: "Ziyu Zhang"
 title_separator: "-"
 name: &name "Ziyu Zhang"
-description: &description "Your Name's academic portfolio" # Update this with a general description of your site, this is the default if not overridden by a page
+description: &description "Ziyu Zhang is an associate professor of mathematics at ShanghaiTech University. His research focuses on moduli spaces of sheaves and holomorphic symplectic manifolds."
 url:
   https://ziyuzhang.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
   # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
@@ -162,7 +162,6 @@ analytics:
 include:
   - .htaccess
   - _pages
-  - files
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
@@ -190,6 +189,38 @@ exclude:
   - README
   - tmp
   - vendor
+  # Retired versions of the main pages and the unused privacy page.
+  - _pages/publications-old.html
+  - _pages/talks-old.html
+  - _pages/teaching-old.html
+  - _pages/terms.md
+  # AcademicPages examples and their supporting files.
+  - _drafts
+  - _portfolio
+  - _posts
+  - _publications
+  - _talks
+  - _teaching
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/cv-json.md
+  - _pages/cv.md
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/portfolio.html
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/year-archive.html
+  - files/bibtex1.bib
+  - files/paper[1-3].pdf
+  - files/slides[1-3].pdf
+  - markdown_generator
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
+  - talkmap_out.ipynb
 keep_files:
   - .git
   - .svn

@@ -12,6 +12,12 @@ author_profile: true
 {% endif %}
 
 - Explicit Degenerations of Hyperkähler Manifolds,  
+  East China Normal University, Shanghai, December 2026.
+- Explicit Degenerations of Hyperkähler Manifolds,  
+  Westlake Math Colloquium, Westlake University, Hangzhou, October 2026.
+- Explicit Degenerations of Hyperkähler Manifolds,  
+  Xi’an Jiaotong University, Xi’an, October 2026.
+- Explicit Degenerations of Hyperkähler Manifolds,  
   Special Activity of the Hitchin-Ngô Laboratory, Fields Institute Shanghai, May 2026.
 - Examples of stable bundles on hyperkähler manifolds of higher dimensions,  
   Workshop on geometry and moduli, Zhejiang University, July 2024.
