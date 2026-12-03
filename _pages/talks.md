@@ -14,6 +14,8 @@ author_profile: true
 - Explicit Degenerations of Hyperkähler Manifolds,  
   East China Normal University, Shanghai, December 2026.
 - Explicit Degenerations of Hyperkähler Manifolds,  
+  Shanghai Institute for Mathematics and Interdisciplinary Sciences (SIMIS), November 2026.
+- Explicit Degenerations of Hyperkähler Manifolds,  
   Westlake Math Colloquium, Westlake University, Hangzhou, October 2026.
 - Explicit Degenerations of Hyperkähler Manifolds,  
   Xi’an Jiaotong University, Xi’an, October 2026.

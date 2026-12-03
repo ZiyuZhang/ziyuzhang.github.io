@@ -14,7 +14,7 @@ author_profile: true
 
 - Yeqin Liu, Yu Shen, Ziyu Zhang  
   **Cartan Determinants in algebraic geometry**  
-  arXiv:2609.29598 [math.AG]  
+  arXiv:2609.29598 [math.AG], 12 pp.  
   [arXiv](https://doi.org/10.48550/arXiv.2609.29598){: .btn--research} [PDF](../files/Cartan-determinant.pdf){: .btn--research}
 
 - Lars H. Halle, Klaus Hulek, Ziyu Zhang  
